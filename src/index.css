@@ -1,0 +1,126 @@
+@import './legacy.css';
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body > #root {
+  display: contents;
+}
+
+#page-loader {
+  background: transparent;
+}
+
+#loader-boot-counter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+  z-index: 10;
+}
+
+#loader-boot-note {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: clamp(8px, 1.2vh, 16px);
+  font-family: 'Cabinet Grotesk', 'Pangram Sans Rounded', sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: rgba(0, 85, 255, 0.9);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+#loader-boot-note span {
+  position: absolute;
+  bottom: 0;
+  display: block;
+}
+
+.loader-boot-note-left {
+  left: clamp(20px, 3vw, 44px);
+}
+
+.loader-boot-note-center {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.loader-boot-note-right {
+  right: clamp(20px, 3vw, 44px);
+  text-align: right;
+}
+
+#loader-boot-track {
+  position: relative;
+  width: clamp(500px, 62vw, 920px);
+  height: clamp(124px, 16vw, 228px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#loader-boot-inner {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, calc(-50% + 0.055em));
+  width: max-content;
+  z-index: 2;
+}
+
+#loader-boot-mover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: max-content;
+  margin-inline: auto;
+  padding-inline: 0.06em 0.12em;
+  box-sizing: border-box;
+}
+
+.loader-boot-col {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #0055ff;
+  font-family: 'Cabinet Grotesk', 'Pangram Sans Rounded', sans-serif;
+  font-weight: 900;
+  font-size: clamp(5rem, 20vw, 15rem);
+  line-height: 0.82;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
+}
+
+.loader-boot-digit-col {
+  min-width: 0.74em;
+}
+
+.loader-boot-shell {
+  display: block;
+  width: 0.74em;
+  height: 0.9em;
+  overflow: hidden;
+}
+
+.loader-boot-face {
+  display: block;
+  color: #0055ff;
+  font: inherit;
+  line-height: inherit;
+}
+
+#page-loader[data-runtime-loader='true'] #loader-boot-counter,
+body:not(.page-loading) #loader-boot-counter {
+  display: none;
+}

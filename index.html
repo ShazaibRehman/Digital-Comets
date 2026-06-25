@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Comets</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <!-- GSAP + ScrollTrigger -->
+  <!-- Lenis smooth scroll -->
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js" crossorigin />
+  <!-- Eager media preloads -->
+  <link rel="preload" as="image" href="media/whitelogo.svg" />
+  <link rel="preload" as="image" href="media/blacklogo.svg" />
+  <link rel="preload" as="image" href="media/eliasllc.jpg" />
+  <link rel="preload" as="image" href="media/honey.jpg" />
+  <link rel="preload" as="image" href="media/manellihair.jpg" />
+  <link rel="preload" as="image" href="media/orion.jpg" />
+  <link rel="preload" as="image" href="media/longevityclub.jpg" />
+  <link rel="preload" as="image" href="media/Fosteradams.jpg" />
+  <link rel="preload" as="image" href="media/W%26S.jpg" />
+  <link rel="preload" as="image" href="media/pex%20plant.jpg" />
+  <link rel="preload" as="image" href="media/healo%20foods.jpg" />
+  <link rel="preload" as="image" href="media/mitchell-luo-TtX79Vkm8gs-unsplash.jpg" />
+  <link rel="preload" as="font" href="PPPangramSansRounded/PPPangramSansRounded-Light.otf" type="font/otf" crossorigin />
+  <link rel="preload" as="font" href="PPPangramSansRounded/PPPangramSansRounded-Bold.otf" type="font/otf" crossorigin />
+  <link rel="preload" as="font" href="PPPangramSansRounded/PPPangramSansRounded-Medium.otf" type="font/otf" crossorigin />
+  <link rel="preload" as="font" href="PPPangramSansRounded/PPPangramSansRounded-Semibold.otf" type="font/otf" crossorigin />
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@300,400,500,700,800,900&display=swap" />
+
+  <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+</head>
+<body class="page-loading">
+  <div id="page-loader" aria-hidden="true">
+    <div id="loader-boot-counter">
+      <div id="loader-boot-note">
+        <span class="loader-boot-note-left">DIGITAL COMETS</span>
+        <span class="loader-boot-note-center">SINCE 2012</span>
+        <span class="loader-boot-note-right">STRATEGY &middot; DESIGN &middot; GROWTH</span>
+      </div>
+      <div id="loader-boot-track">
+        <div id="loader-boot-inner">
+          <div id="loader-boot-mover">
+            <span class="loader-boot-col loader-boot-digit-col">
+              <span class="loader-boot-shell">
+                <span class="loader-boot-face">0</span>
+              </span>
+            </span>
+            <span class="loader-boot-col loader-boot-digit-col">
+              <span class="loader-boot-shell">
+                <span class="loader-boot-face">0</span>
+              </span>
+            </span>
+            <span class="loader-boot-col loader-boot-digit-col">
+              <span class="loader-boot-shell">
+                <span class="loader-boot-face">1</span>
+              </span>
+            </span>
+            <span class="loader-boot-col loader-boot-pct">
+              <span class="loader-boot-face">%</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <canvas id="water-bg" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: 0; pointer-events: none;"></canvas>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
